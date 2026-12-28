@@ -39,6 +39,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/gnasheris/LC/tree/master/0006-zigzag-conversion) |
 | [0020-valid-parentheses](https://github.com/gnasheris/Leetcode-Practice/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/gnasheris/Leetcode-Practice/tree/master/0125-valid-palindrome) |
 ## Stack
