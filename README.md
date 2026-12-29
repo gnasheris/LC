@@ -9,6 +9,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | ------- |
 | [0001-two-sum](https://github.com/gnasheris/Leetcode-Practice/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/gnasheris/Leetcode-Practice/tree/master/0004-median-of-two-sorted-arrays) |
+| [0049-group-anagrams](https://github.com/gnasheris/LC/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/gnasheris/Leetcode-Practice/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/gnasheris/Leetcode-Practice/tree/master/0238-product-of-array-except-self) |
 | [0792-binary-search](https://github.com/gnasheris/Leetcode-Practice/tree/master/0792-binary-search) |
@@ -17,11 +18,13 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | ------- |
 | [0001-two-sum](https://github.com/gnasheris/Leetcode-Practice/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/gnasheris/LC/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0049-group-anagrams](https://github.com/gnasheris/LC/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/gnasheris/LC/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/gnasheris/Leetcode-Practice/tree/master/0217-contains-duplicate) |
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/gnasheris/LC/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/gnasheris/Leetcode-Practice/tree/master/0217-contains-duplicate) |
 ## Prefix Sum
 |  |
@@ -42,6 +45,7 @@ Created using [LeetHub](https://github.com/QasimWani/LeetHub)
 | [0006-zigzag-conversion](https://github.com/gnasheris/LC/tree/master/0006-zigzag-conversion) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/gnasheris/LC/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/gnasheris/Leetcode-Practice/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/gnasheris/LC/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/gnasheris/Leetcode-Practice/tree/master/0125-valid-palindrome) |
 ## Stack
 |  |
